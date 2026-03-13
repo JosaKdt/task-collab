@@ -1,0 +1,115 @@
+/* OutilsEquipe.css */
+
+.outils-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f9f9fb;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Formulaire */
+.outils-form {
+  
+  width: 40%;
+  padding: 40px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.outils-form h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.outils-subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Grille de boutons */
+.outils-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.outil-btn {
+  padding: 12px;
+  background-color: #eef2f7;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.outil-btn:hover {
+  background-color: #dbe4f3;
+}
+
+.outil-btn.selected {
+  background-color: #0078d7;
+  color: white;
+  border-color: #0078d7;
+}
+
+/* Bouton continuer */
+.outils-continue {
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.outils-continue:hover {
+  background-color: #005a9e;
+}
+
+.outils-continue:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Illustration */
+.outils-illustration {
+  flex: 1;
+  background-color: #eef2f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.illustration-puzzle {
+  width: 80%;
+  height: 300px;
+  background-image: url("https://img.icons8.com/dotty/80/cloud-firewall.png"); /* remplace par ton image */
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .outils-container {
+    flex-direction: column;
+  }
+
+  .outils-illustration {
+    display: none;
+  }
+
+  .outils-form {
+    padding: 40px 20px;
+  }
+}
